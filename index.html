@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WayFinder Presentation</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body { background: #0f172a; color: #f8fafc; overflow: hidden; }
+    .slide {
+      display: none; height: 100vh; width: 100vw; padding: 50px 80px;
+      flex-direction: column; justify-content: center; align-items: center; text-align: center;
+    }
+    .slide.active { display: flex; }
+    h1 { font-size: 3.2rem; color: #38bdf8; margin-bottom: 16px; }
+    h2 { font-size: 2.2rem; color: #38bdf8; margin-bottom: 24px; }
+    p, li { font-size: 1.3rem; line-height: 1.6; max-width: 850px; color: #cbd5e1; }
+    ul { text-align: left; margin-top: 10px; }
+    li { margin-bottom: 12px; }
+    video { max-width: 80%; max-height: 65vh; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+    .btn {
+      display: inline-block; margin-top: 25px; padding: 14px 32px; background: #0284c7;
+      color: #fff; text-decoration: none; border-radius: 8px; font-size: 1.2rem; font-weight: 600;
+    }
+    .btn:hover { background: #0369a1; }
+    .controls {
+      position: fixed; bottom: 20px; right: 30px; display: flex; gap: 12px; align-items: center;
+    }
+    button {
+      padding: 10px 18px; background: #1e293b; color: #f8fafc; border: 1px solid #334155;
+      border-radius: 6px; cursor: pointer; font-size: 1rem;
+    }
+    button:hover { background: #334155; }
+  </style>
+</head>
+<body>
+
+  <!-- Slide 1: Title -->
+  <div class="slide active">
+    <h1>WayFinder</h1>
+    <p>Your Weather & Mood-Based Travel Companion</p>
+    <p style="margin-top: 20px; font-size: 1.1rem; color: #94a3b8;">Presented by Soumya Chaudhary | Diploma in IT (2nd Year)</p>
+  </div>
+
+  <!-- Slide 2: Intro Video -->
+  <div class="slide">
+    <h2>Project Introduction</h2>
+    <video controls>
+      <source src="intro.mp4.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <!-- Slide 3: About WayFinder -->
+  <div class="slide">
+    <h2>Key Features</h2>
+    <ul>
+      <li><strong>Smart Recommendations:</strong> Suggests destinations based on climate, mood, and budget.</li>
+      <li><strong>Complete Travel Guide:</strong> Shows how to reach, where to stay, and local highlights.</li>
+      <li><strong>Tech Stack:</strong> HTML5, CSS3, JavaScript, Bootstrap 4.</li>
+    </ul>
+  </div>
+
+  <!-- Slide 4: Live Website & Portfolio -->
+  <div class="slide">
+    <h2>Live Project & Portfolio</h2>
+    <p>Explore the live interactive build of WayFinder and my other web projects:</p>
+    <a class="btn" href="https://lovable.dev/share-preview/af82a7fa-48bb-5243-974d-f70be08e8e4e#preview_url=https%3A%2F%2Fid-preview--af82a7fa-48bb-5243-974d-f70be08e8e4e.lovable.app%3F__lovable_token%3DeyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJwcm9qZWN0X2lkIjoiYWY4MmE3ZmEtNDhiYi01MjQzLTk3NGQtZjcwYmUwOGU4ZTRlIiwiYWNjZXNzX3R5cGUiOiJ2aWV3ZXIiLCJpc3MiOiJsb3ZhYmxlLWFwaSIsInN1YiI6ImFmODJhN2ZhLTQ4YmItNTI0My05NzRkLWY3MGJlMDhlOGU0ZSIsImF1ZCI6WyJsb3ZhYmxlLWFwcCJdLCJleHAiOjE3OTc2NjE2NjQsIm5iZiI6MTc5NzMxODcwMiwiaWF0IjoxNzk3MzE4NzAyLCJqdGkiOiIyYzZlMGY0Yi02NmU4LTQ3YjYtOTY5NS0yMzVlYTA1OWQ1N2YifQ.P0O8g20Sh3RHJ3VYwkYyLw-dRrJOW3vkRKOlACTooezIhpYjy6V9HfAsM88uZ5KKP6btoeHeMEVXqC471KXFbkmWp_7ioXEXj6M8fllosRk06GRjhbKfeAPIjv47gvMrQ6L3JoBn4vyip1hBG8-qzm9wcYarW3xGiGcaiWW9znYxP1crj4vPoLg2unXdeBLg6JEuQSClfZWuR0pu8ttFr9IgId1GmAzXXZUmRP4VLjKX8w0-6TsHdsCcbAttUVCeAUF4DiSB7dg2Jz6uTtwjki5bBom7GpU_zXsOV_uoTmNlMSCyWJ3rWSGTI_fbKcjFYR-Y3RJFInAoXXUJNpkrO6tFAtRD9feIn3MaOOlHWFtss2v2iVbkcxw3Ih5AGUzUiOON53fO61PXBfB8yqTl_jojXlo-RwwnZYodXsOoGD-yqKk4eWF7kkS1klhxqi12xhxB0B88hSxY9Sr8aZp1t05oi33rVZ4SSTGrLNJFiOVhWNGcqb8LXH-a5d6iXKiw" target="_blank">Open WayFinder Live Website</a>
+    <a class="btn" href="C:\Users\admin\Desktop\wayfinder\PORTFOLIO\index.html" target="_blank" style="background:#0f766e; margin-left: 12px;">View My Portfolio</a>
+  </div>
+
+  <!-- Slide 5: End Video -->
+  <div class="slide">
+    <h2>Thank You</h2>
+    <video controls>
+      <source src="C:\Users\admin\Desktop\wayfinder\end.mp4.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="controls">
+    <span id="counter" style="color:#94a3b8; margin-right:8px;">1 / 5</span>
+    <button onclick="changeSlide(-1)">← Prev</button>
+    <button onclick="changeSlide(1)">Next →</button>
+  </div>
+
+  <script>
+    let current = 0;
+    const slides = document.querySelectorAll('.slide');
+    const counter = document.getElementById('counter');
+
+    function showSlide(index) {
+      slides.forEach((s, i) => {
+        s.classList.toggle('active', i === index);
+        const vid = s.querySelector('video');
+        if (vid && i !== index) vid.pause();
+      });
+      counter.textContent = `${index + 1} / ${slides.length}`;
+    }
+
+    function changeSlide(step) {
+      current = (current + step + slides.length) % slides.length;
+      showSlide(current);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') changeSlide(1);
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+    });
+  </script>
+</body>
+</html>
